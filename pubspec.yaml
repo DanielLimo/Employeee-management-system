@@ -1,0 +1,32 @@
+name: employee_management_app
+description: "Employee Management System Frontend"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+  provider: ^6.1.1
+  intl: ^0.18.1
+  flutter_form_builder: ^9.1.1
+  fluttertoast: ^8.2.4
+
+  # New dependencies for JWT authentication
+  dio: ^5.4.0                 # HTTP client with interceptors
+  flutter_secure_storage: ^9.0.0  # Secure token storage
+  jwt_decoder: ^2.0.1         # Decode JWT to get user role (optional)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
